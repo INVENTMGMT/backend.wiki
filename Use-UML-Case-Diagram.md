@@ -1,0 +1,1 @@
+![diagram](https://raw.githubusercontent.com/INVENTMGMT/backend/33d64609187c7634a2a539a671c1d60a861dd10a/UMLCaseDiagram.pdf)
