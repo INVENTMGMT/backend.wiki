@@ -1,0 +1,1 @@
+![diagram](https://github.com/INVENTMGMT/backend/blob/master/ClassDiagram.png?raw=true)
